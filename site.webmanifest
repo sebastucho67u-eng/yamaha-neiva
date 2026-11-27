@@ -1,0 +1,22 @@
+{
+  "name": "Yamaha Supermotos Neiva | Concesionario Oficial en Neiva, Huila",
+  "short_name": "Yamaha Neiva",
+  "description": "Concesionario Oficial Yamaha Supermotos Neiva en Carrera 5 12-45, Neiva, Huila, Colombia. Venta de motocicletas nuevas, fichas técnicas, crédito fácil, repuestos genuinos y taller autorizado.",
+  "lang": "es-CO",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "motos/yamamotos-logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "motos/yamamotos-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

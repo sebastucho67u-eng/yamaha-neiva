@@ -1,34 +1,80 @@
-# ==============================================================================
-# ROBOTS.TXT - YAMAHA NEIVA (CONCESIONARIO OFICIAL HUILA)
-# Optimizado para Googlebot, Bingbot y Motores de Búsqueda
-# ==============================================================================
+# =====================================================================
+# robots.txt — Yamaha Supermotos Neiva
+# Concesionario Oficial Yamaha en Neiva y Huila, Colombia
+# Dirección: Carrera 5 12-45, Neiva, Huila, Colombia
+# =====================================================================
 
 User-agent: *
 Allow: /
-Allow: /assets/
-Allow: /assets/images/
-Allow: /assets/video/
+Allow: /index.html
 Allow: /css/
 Allow: /js/
+Allow: /motos/
 
-# Prioridad de indexación para Googlebot
+# Motores de búsqueda principales para posicionamiento rápido en Colombia
 User-agent: Googlebot
 Allow: /
-Allow: /*.html
-Allow: /*.css
-Allow: /*.js
-Allow: /*.png
-Allow: /*.jpg
-Allow: /*.svg
-Allow: /*.webp
 
-# Prioridad para Googlebot Mobile (Búsquedas en celular en Neiva y Huila)
-User-agent: Googlebot-Mobile
+User-agent: Googlebot-Image
+Allow: /motos/
+
+User-agent: Googlebot-Video
+Allow: /motos/
+
+User-agent: Bingbot
 Allow: /
 
-# Rastreador de Imágenes de Google
-User-agent: Googlebot-Image
-Allow: /assets/images/
+# Bloqueo explícito de rastreadores de IA y scrapers automatizados
+User-agent: GPTBot
+Disallow: /
 
-# Mapa del Sitio XML Oficial
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+# Ubicación del Sitemap XML Oficial
 Sitemap: https://yamahasupermotosneiva.com.co/sitemap.xml

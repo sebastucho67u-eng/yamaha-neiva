@@ -1,57 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
+  <!-- Página Principal: Concesionario Oficial Yamaha Supermotos Neiva - Huila -->
   <url>
     <loc>https://yamahasupermotosneiva.com.co/</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://yamahasupermotosneiva.com.co/assets/images/logo-yamaha-neiva.svg</image:loc>
-      <image:title>Yamaha Neiva - Concesionario Oficial Huila</image:title>
+      <image:loc>https://yamahasupermotosneiva.com.co/motos/yamamotos-logo.jpg</image:loc>
+      <image:title>Yamaha Supermotos Neiva - Concesionario Oficial Yamaha en Carrera 5 12-45, Neiva, Huila</image:title>
+      <image:caption>Venta de motocicletas Yamaha nuevas, fichas técnicas, repuestos genuinos, Yamalube y servicio técnico autorizado en Neiva y Huila.</image:caption>
+      <image:geo_location>Neiva, Huila, Colombia</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://yamahasupermotosneiva.com.co/motos/nmax%20ficha%20tecnica.jpg</image:loc>
+      <image:title>Yamaha NMAX en Neiva - Ficha Técnica y Precio Oficial</image:title>
+      <image:geo_location>Neiva, Huila, Colombia</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://yamahasupermotosneiva.com.co/motos/xtz%20125%20ficha%20tecnica.jpg</image:loc>
+      <image:title>Yamaha XTZ 125 en Neiva y Huila - Ficha Técnica y Precio</image:title>
+      <image:geo_location>Neiva, Huila, Colombia</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://yamahasupermotosneiva.com.co/motos/mt09%20ficha%20tecnica.jpg</image:loc>
+      <image:title>Yamaha MT09 en Neiva - Ficha Técnica y Precio Oficial</image:title>
+      <image:geo_location>Neiva, Huila, Colombia</image:geo_location>
     </image:image>
   </url>
+
+  <!-- Motocicletas Destacadas en Neiva: NMAX, XTZ 125 y MT09 -->
   <url>
-    <loc>https://yamahasupermotosneiva.com.co/#catalogo</loc>
-    <lastmod>2026-09-25</lastmod>
+    <loc>https://yamahasupermotosneiva.com.co/#motos-destacadas</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
   </url>
+
+  <!-- Catálogo Completo de las 35 Motocicletas y Fichas Técnicas en Neiva -->
   <url>
-    <loc>https://yamahasupermotosneiva.com.co/#test-drive</loc>
-    <lastmod>2026-09-25</lastmod>
+    <loc>https://yamahasupermotosneiva.com.co/#catalogo-motos</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Nuestros Servicios en Neiva y Huila: Venta, Taller, Repuestos y Crédito -->
+  <url>
+    <loc>https://yamahasupermotosneiva.com.co/#nuestros-servicios</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.90</priority>
   </url>
+
+  <!-- Simulador de Crédito de Motos Yamaha en Neiva -->
   <url>
-    <loc>https://yamahasupermotosneiva.com.co/#simulador</loc>
-    <lastmod>2026-09-25</lastmod>
+    <loc>https://yamahasupermotosneiva.com.co/#simulador-credito</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.90</priority>
   </url>
+
+  <!-- Recomendaciones Oficiales Yamaha Supermotos Neiva -->
   <url>
-    <loc>https://yamahasupermotosneiva.com.co/#servicios</loc>
-    <lastmod>2026-09-25</lastmod>
+    <loc>https://yamahasupermotosneiva.com.co/#recomendaciones</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.80</priority>
   </url>
+
+  <!-- Últimas Entradas y Blog Yamaha Huila -->
   <url>
-    <loc>https://yamahasupermotosneiva.com.co/#sede</loc>
-    <lastmod>2026-09-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://yamahasupermotosneiva.com.co/#blog</loc>
-    <lastmod>2026-09-25</lastmod>
+    <loc>https://yamahasupermotosneiva.com.co/#ultimas-entradas</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.85</priority>
   </url>
+
+  <!-- Preguntas Frecuentes sobre Compra, Matrícula y Garantía en Neiva -->
   <url>
-    <loc>https://yamahasupermotosneiva.com.co/#contacto</loc>
-    <lastmod>2026-09-25</lastmod>
+    <loc>https://yamahasupermotosneiva.com.co/#preguntas-frecuentes</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Atención al Cliente y Cotizaciones por WhatsApp en Neiva -->
+  <url>
+    <loc>https://yamahasupermotosneiva.com.co/#necesitas-ayuda</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Ficha de Ubicación Oficial: Carrera 5 12-45, Neiva, Huila -->
+  <url>
+    <loc>https://yamahasupermotosneiva.com.co/#ficha-ubicacion</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
   </url>
 </urlset>
